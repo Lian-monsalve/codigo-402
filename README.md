@@ -17,4 +17,6 @@ Proyecto de integración y pagos en la red de prueba (testnet) de Stellar.
 
 ## Mi verificador
 - Pago que verifiqué con RPC: 5147142029673d5c6b569d0763b86bc2d54096cec4e1e0beedac40327a4fd879
+- Pago vigente verificado en testnet: 69bc71d372b1f7194d359596111b184145fb67948025c51e109106e647ccd862
+- Verlo: https://stellar.expert/explorer/testnet/tx/69bc71d372b1f7194d359596111b184145fb67948025c51e109106e647ccd862
 
